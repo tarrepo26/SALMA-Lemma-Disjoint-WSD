@@ -1,0 +1,81 @@
+{
+  "conditions": {
+    "lemma_disjoint": {
+      "lemma_overlap": {
+        "all_three": 0,
+        "any_multiple_partitions": 0,
+        "dev_test": 0,
+        "train_dev": 0,
+        "train_test": 0
+      },
+      "partitions": {
+        "dev": {
+          "pairs": 13963,
+          "targets": 2889,
+          "unique_lemma_ids": 367,
+          "unique_sentence_groups": 634
+        },
+        "test": {
+          "pairs": 32267,
+          "targets": 5779,
+          "unique_lemma_ids": 735,
+          "unique_sentence_groups": 683
+        },
+        "train": {
+          "pairs": 90536,
+          "targets": 20226,
+          "unique_lemma_ids": 2575,
+          "unique_sentence_groups": 708
+        }
+      },
+      "sentence_group_overlap": {
+        "all_three": 618,
+        "any_multiple_partitions": 699,
+        "dev_test": 618,
+        "train_dev": 634,
+        "train_test": 683
+      }
+    },
+    "standard": {
+      "lemma_overlap": {
+        "all_three": 607,
+        "any_multiple_partitions": 1553,
+        "dev_test": 632,
+        "train_dev": 843,
+        "train_test": 1292
+      },
+      "partitions": {
+        "dev": {
+          "pairs": 10657,
+          "targets": 2304,
+          "unique_lemma_ids": 984,
+          "unique_sentence_groups": 70
+        },
+        "test": {
+          "pairs": 24091,
+          "targets": 5082,
+          "unique_lemma_ids": 1586,
+          "unique_sentence_groups": 143
+        },
+        "train": {
+          "pairs": 102018,
+          "targets": 21508,
+          "unique_lemma_ids": 3267,
+          "unique_sentence_groups": 495
+        }
+      },
+      "sentence_group_overlap": {
+        "all_three": 0,
+        "any_multiple_partitions": 0,
+        "dev_test": 0,
+        "train_dev": 0,
+        "train_test": 0
+      }
+    }
+  },
+  "normalized_lemma_ids": 3677,
+  "pairs": 136766,
+  "partition_seed": 42,
+  "release_version": "1.0.0",
+  "targets": 28894
+}
