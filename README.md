@@ -2,7 +2,7 @@
 
 Identifier-only companion artifact for *Independent Context-Gloss Encoding for Unseen-Lemma Generalization in Arabic Word Sense Disambiguation*.
 
-This release records the exact evaluated target and candidate-pair partitions (partition seed 42). It does not contain the SALMA text, glosses, annotation grades, token sequences, training or evaluation code, predictions, or trained models. It supports identification and verification of the evaluated partitions, not complete end-to-end computational reproduction.
+This release records the exact evaluated target and candidate-pair partitions (partition seed 42). It does not contain the SALMA text, glosses, annotation grades, token sequences, training or evaluation code, predictions, or trained models. 
 
 ## Original resource and attribution
 
